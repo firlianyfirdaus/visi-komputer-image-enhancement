@@ -57,6 +57,6 @@ Hasil eksperimen menunjukkan bahwa metode Gaussian Blur + Sharpening menghasilka
 
 ## Penulis
 
-Firliany Firdaus
+Firliany Firdaus (D121231077)
 Program Studi Teknik Informatika
 Universitas Hasanuddin
